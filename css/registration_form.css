@@ -1,0 +1,208 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #e8eaf6;
+  padding: 30px 10px;
+  min-height: 100vh;
+}
+
+/* ===== PAGE HEADING ===== */
+h2 {
+  text-align: center;
+  color: #283593;
+  font-size: 1.9em;
+  text-transform: uppercase;
+  text-decoration: underline;
+  letter-spacing: 2px;
+  margin-bottom: 22px;
+}
+
+/* ===== FORM CONTAINER ===== */
+.form-container {
+  max-width: 760px;
+  margin: 0 auto;
+  background-color: #5c6bc0;
+  padding: 32px 28px;
+  border-radius: 8px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.22);
+}
+
+/* ===== SECTION HEADING ===== */
+.section-heading {
+  color: #ffcc80;
+  font-size: 0.82em;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  border-bottom: 1px solid #7986cb;
+  padding-bottom: 5px;
+  margin-bottom: 14px;
+  margin-top: 20px;
+}
+
+.section-heading:first-child {
+  margin-top: 0;
+}
+
+/* ===== FORM ROW ===== */
+.form-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+/* ===== LABEL ===== */
+.form-row label {
+  width: 155px;
+  min-width: 155px;
+  color: #ffffff;
+  font-size: 0.88em;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* ===== INPUTS / SELECT / TEXTAREA ===== */
+.form-row input[type="text"],
+.form-row input[type="email"],
+.form-row input[type="tel"],
+.form-row input[type="number"],
+.form-row select,
+.form-row textarea {
+  flex: 1;
+  padding: 8px 10px;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.88em;
+  background-color: #e8eaf6;
+  color: #333333;
+  outline: none;
+  transition: background-color 0.2s;
+}
+
+.form-row input[type="text"]:focus,
+.form-row input[type="email"]:focus,
+.form-row input[type="tel"]:focus,
+.form-row input[type="number"]:focus,
+.form-row select:focus,
+.form-row textarea:focus {
+  background-color: #ffffff;
+}
+
+.form-row textarea {
+  height: 82px;
+  resize: vertical;
+}
+
+/* ===== RADIO & CHECKBOX GROUP ===== */
+.radio-group,
+.check-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+}
+
+.radio-group label,
+.check-group label {
+  color: #ffffff;
+  font-size: 0.88em;
+  width: auto;
+  min-width: auto;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  accent-color: #ff7043;
+  width: 15px;
+  height: 15px;
+  cursor: pointer;
+}
+
+/* ===== QUALIFICATION TABLE ===== */
+.qual-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #e8eaf6;
+  margin-top: 6px;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.qual-table th {
+  background-color: #283593;
+  color: #ffffff;
+  padding: 8px 10px;
+  font-size: 0.82em;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+.qual-table td {
+  padding: 6px 8px;
+  font-size: 0.85em;
+  border: 1px solid #9fa8da;
+  color: #333333;
+  text-align: center;
+}
+
+.qual-table td input {
+  width: 100%;
+  padding: 4px 6px;
+  border: 1px solid #9fa8da;
+  border-radius: 3px;
+  font-size: 0.85em;
+  background-color: #ffffff;
+  text-align: center;
+  outline: none;
+}
+
+.qual-table td input:focus {
+  border-color: #3949ab;
+}
+
+/* ===== BUTTONS ===== */
+.btn-row {
+  text-align: center;
+  margin-top: 26px;
+}
+
+.btn-row button {
+  padding: 11px 38px;
+  margin: 0 8px;
+  border: none;
+  border-radius: 5px;
+  font-size: 0.95em;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: opacity 0.2s, transform 0.1s;
+}
+
+.btn-row button:hover {
+  opacity: 0.88;
+  transform: translateY(-1px);
+}
+
+.btn-submit {
+  background-color: #1a237e;
+  color: #ffffff;
+}
+
+.btn-reset {
+  background-color: #e0e0e0;
+  color: #333333;
+}

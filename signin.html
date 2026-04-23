@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign In</title>
+
+  <!-- External CSS file -->
+  <link rel="stylesheet" href="css/signin.css" />
+</head>
+<body>
+
+<div class="container">
+
+  <!-- ===== LEFT PANEL – Create Account ===== -->
+  <div class="left-panel">
+    <h2>Create,<br />Account!</h2>
+    <p>Sign up if you still don't have an account and join us today for free.</p>
+    <a href="signup.html" class="btn-outline">SIGN UP</a>
+  </div>
+
+  <!-- ===== RIGHT PANEL – Sign In ===== -->
+  <div class="right-panel">
+    <h2>Sign in</h2>
+
+    <!-- Social login buttons -->
+    <div class="social-row">
+      <button class="social-btn" title="Sign in with Apple">🍎</button>
+      <button class="social-btn" title="Sign in with Microsoft">⚙️</button>
+      <button class="social-btn" title="Sign in with Google">G</button>
+    </div>
+
+    <div class="divider">Or sign in using E-Mail Address</div>
+
+    <form id="signinForm" action="#" method="post" novalidate>
+
+      <div class="input-group">
+        <input type="email" id="si_email" name="email"
+               placeholder="Email Address" required />
+      </div>
+
+      <div class="input-group">
+        <input type="password" id="si_pass" name="password"
+               placeholder="Password" required />
+      </div>
+
+      <div class="forgot">
+        <a href="#">Forgot your password?</a>
+      </div>
+
+      <button type="submit" class="btn-signin">Sign In</button>
+
+      <p class="err-msg" id="siErr"></p>
+
+    </form>
+  </div>
+
+</div>
+
+<!-- Validation Script -->
+<script>
+  document.getElementById('signinForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    const email = document.getElementById('si_email').value.trim();
+    const pass  = document.getElementById('si_pass').value;
+    const err   = document.getElementById('siErr');
+
+    if (!email || !pass) {
+      err.style.color = '#e74c3c';
+      err.textContent = '⚠️ Please enter both email and password.';
+      return;
+    }
+    err.style.color = '#27ae60';
+    err.textContent = '✅ Signed in successfully!';
+  });
+</script>
+
+</body>
+</html>

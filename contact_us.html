@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us</title>
+
+  <!-- External CSS file -->
+  <link rel="stylesheet" href="css/contact_us.css" />
+</head>
+<body>
+
+<div class="wrapper">
+
+  <!-- ===== LEFT: Contact Info Panel ===== -->
+  <aside class="info-panel">
+    <h2>Get in touch</h2>
+
+    <div class="info-item">
+      <span class="icon">👤</span>
+      <p><strong>Name</strong><br />CDAC Mumbai</p>
+    </div>
+
+    <div class="info-item">
+      <span class="icon">✉️</span>
+      <p><strong>Email</strong><br /><a href="mailto:info@cdac.in">info@cdac.in</a></p>
+    </div>
+
+    <div class="info-item">
+      <span class="icon">📞</span>
+      <p><strong>Phone</strong><br />+91 22 2821 7000</p>
+    </div>
+
+    <div class="info-item">
+      <span class="icon">📍</span>
+      <p><strong>Address</strong><br />Juhu Road, Santacruz (W),<br />Mumbai – 400 049</p>
+    </div>
+
+    <div class="social-icons">
+      <a href="#" title="Facebook">f</a>
+      <a href="#" title="Twitter">t</a>
+      <a href="#" title="Instagram">in</a>
+      <a href="#" title="YouTube">▶</a>
+    </div>
+  </aside>
+
+  <!-- ===== RIGHT: Contact Form ===== -->
+  <div class="form-panel">
+    <h2>Contact Us</h2>
+
+    <form id="contactForm" action="#" method="post" novalidate>
+
+      <!-- First Name + Last Name -->
+      <div class="input-row">
+        <div class="input-group">
+          <label for="c_fname">First Name *</label>
+          <input type="text" id="c_fname" name="first_name"
+                 placeholder="Your first name" required />
+        </div>
+        <div class="input-group">
+          <label for="c_lname">Last Name</label>
+          <input type="text" id="c_lname" name="last_name"
+                 placeholder="Your last name" />
+        </div>
+      </div>
+
+      <div class="input-group">
+        <label for="c_email">Email ID *</label>
+        <input type="email" id="c_email" name="email"
+               placeholder="you@example.com" required />
+      </div>
+
+      <div class="input-group">
+        <label for="c_phone">Contact Number</label>
+        <input type="tel" id="c_phone" name="phone"
+               maxlength="13" placeholder="+91 XXXXXXXXXX" />
+      </div>
+
+      <div class="input-group">
+        <label for="c_website">Website</label>
+        <input type="url" id="c_website" name="website"
+               placeholder="https://yourwebsite.com" />
+      </div>
+
+      <!-- Subject dropdown -->
+      <div class="input-group">
+        <label for="c_subject">Subject</label>
+        <select id="c_subject" name="subject">
+          <option value="">-- Select a subject --</option>
+          <option value="course">Course Enquiry</option>
+          <option value="admission">Admission Query</option>
+          <option value="support">Technical Support</option>
+          <option value="placement">Placement Info</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+
+      <!-- Query Type – Radio buttons -->
+      <div class="input-group">
+        <label>Query Type</label>
+        <div class="radio-inline">
+          <label><input type="radio" name="query_type" value="general" checked /> General</label>
+          <label><input type="radio" name="query_type" value="complaint" /> Complaint</label>
+          <label><input type="radio" name="query_type" value="feedback" /> Feedback</label>
+          <label><input type="radio" name="query_type" value="suggestion" /> Suggestion</label>
+        </div>
+      </div>
+
+      <!-- Preferred Contact – Checkboxes -->
+      <div class="input-group">
+        <label>Preferred Contact Method</label>
+        <div class="radio-inline">
+          <label><input type="checkbox" name="contact_pref" value="email" /> Email</label>
+          <label><input type="checkbox" name="contact_pref" value="phone" /> Phone</label>
+          <label><input type="checkbox" name="contact_pref" value="whatsapp" /> WhatsApp</label>
+        </div>
+      </div>
+
+      <!-- Message -->
+      <div class="input-group">
+        <label for="c_message">Message *</label>
+        <textarea id="c_message" name="message"
+                  placeholder="Write your message here…" required></textarea>
+      </div>
+
+      <button type="submit" class="btn-submit">Submit</button>
+      <p class="form-msg" id="cMsg"></p>
+
+    </form>
+  </div>
+
+</div>
+
+<!-- Validation Script -->
+<script>
+  document.getElementById('contactForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    const name  = document.getElementById('c_fname').value.trim();
+    const email = document.getElementById('c_email').value.trim();
+    const msg   = document.getElementById('c_message').value.trim();
+    const out   = document.getElementById('cMsg');
+
+    if (!name || !email || !msg) {
+      out.style.color = '#e74c3c';
+      out.textContent = '⚠️ Please fill all required (*) fields.';
+      return;
+    }
+    out.style.color = '#27ae60';
+    out.textContent = '✅ Your message has been sent! We will contact you soon.';
+  });
+</script>
+
+</body>
+</html>

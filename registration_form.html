@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Registration Form</title>
+
+  <!-- External CSS file -->
+  <link rel="stylesheet" href="css/registration_form.css" />
+</head>
+<body>
+
+<h2>Student Registration Form</h2>
+
+<div class="form-container">
+  <form action="#" method="post">
+
+    <!-- ===== PERSONAL INFORMATION ===== -->
+    <div class="section-heading">Personal Information</div>
+
+    <div class="form-row">
+      <label for="fname">First Name</label>
+      <input type="text" id="fname" name="first_name"
+             maxlength="30" placeholder="Max 30 characters (a-z, A-Z)" required />
+    </div>
+
+    <div class="form-row">
+      <label for="lname">Last Name</label>
+      <input type="text" id="lname" name="last_name"
+             maxlength="30" placeholder="Max 30 characters (a-z, A-Z)" required />
+    </div>
+
+    <div class="form-row">
+      <label>Date of Birth</label>
+      <!-- Using three selects for Day / Month / Year -->
+      <select name="dob_day" id="dob_day">
+        <option value="">Day</option>
+        <option>1</option><option>2</option><option>3</option><option>4</option>
+        <option>5</option><option>6</option><option>7</option><option>8</option>
+        <option>9</option><option>10</option><option>11</option><option>12</option>
+        <option>13</option><option>14</option><option>15</option><option>16</option>
+        <option>17</option><option>18</option><option>19</option><option>20</option>
+        <option>21</option><option>22</option><option>23</option><option>24</option>
+        <option>25</option><option>26</option><option>27</option><option>28</option>
+        <option>29</option><option>30</option><option>31</option>
+      </select>
+      <select name="dob_month" id="dob_month">
+        <option value="">Month</option>
+        <option value="01">January</option>
+        <option value="02">February</option>
+        <option value="03">March</option>
+        <option value="04">April</option>
+        <option value="05">May</option>
+        <option value="06">June</option>
+        <option value="07">July</option>
+        <option value="08">August</option>
+        <option value="09">September</option>
+        <option value="10">October</option>
+        <option value="11">November</option>
+        <option value="12">December</option>
+      </select>
+      <select name="dob_year" id="dob_year">
+        <option value="">Year</option>
+        <option>2008</option><option>2007</option><option>2006</option>
+        <option>2005</option><option>2004</option><option>2003</option>
+        <option>2002</option><option>2001</option><option>2000</option>
+        <option>1999</option><option>1998</option><option>1997</option>
+        <option>1996</option><option>1995</option><option>1990</option>
+        <option>1985</option><option>1980</option>
+      </select>
+    </div>
+
+    <div class="form-row">
+      <label for="email">Email ID</label>
+      <input type="email" id="email" name="email"
+             placeholder="example@email.com" required />
+    </div>
+
+    <div class="form-row">
+      <label for="mobile">Mobile Number</label>
+      <input type="tel" id="mobile" name="mobile"
+             maxlength="10" pattern="[0-9]{10}"
+             placeholder="10 digit number (no zero prefix)" required />
+    </div>
+
+    <div class="form-row">
+      <label>Gender</label>
+      <div class="radio-group">
+        <label><input type="radio" name="gender" value="male" /> Male</label>
+        <label><input type="radio" name="gender" value="female" /> Female</label>
+        <label><input type="radio" name="gender" value="other" /> Other</label>
+      </div>
+    </div>
+
+    <!-- ===== ADDRESS ===== -->
+    <div class="section-heading">Address</div>
+
+    <div class="form-row">
+      <label for="address">Full Address</label>
+      <textarea id="address" name="address"
+                placeholder="House No., Street, Area..."></textarea>
+    </div>
+
+    <div class="form-row">
+      <label for="city">City</label>
+      <input type="text" id="city" name="city"
+             maxlength="30" placeholder="Max 30 characters (a-z, A-Z)" />
+    </div>
+
+    <div class="form-row">
+      <label for="pincode">Pin Code</label>
+      <input type="text" id="pincode" name="pincode"
+             maxlength="6" pattern="[0-9]{6}" placeholder="6 digit pin code" />
+    </div>
+
+    <div class="form-row">
+      <label for="state">State</label>
+      <input type="text" id="state" name="state"
+             maxlength="30" placeholder="Max 30 characters (a-z, A-Z)" />
+    </div>
+
+    <div class="form-row">
+      <label for="country">Country</label>
+      <select id="country" name="country">
+        <option value="India" selected>India</option>
+        <option value="USA">USA</option>
+        <option value="UK">UK</option>
+        <option value="Australia">Australia</option>
+        <option value="Canada">Canada</option>
+        <option value="Other">Other</option>
+      </select>
+    </div>
+
+    <!-- ===== HOBBIES ===== -->
+    <div class="section-heading">Hobbies</div>
+
+    <div class="form-row">
+      <label>Hobbies</label>
+      <div class="check-group">
+        <label><input type="checkbox" name="hobby" value="drawing" /> Drawing</label>
+        <label><input type="checkbox" name="hobby" value="singing" /> Singing</label>
+        <label><input type="checkbox" name="hobby" value="dancing" /> Dancing</label>
+        <label><input type="checkbox" name="hobby" value="sketching" /> Sketching</label>
+        <label>
+          <input type="checkbox" name="hobby" value="others" /> Others:
+          <input type="text" name="hobby_other" style="width:110px; margin-left:6px;" placeholder="specify" />
+        </label>
+      </div>
+    </div>
+
+    <!-- ===== QUALIFICATION TABLE ===== -->
+    <div class="section-heading">Qualification Details</div>
+
+    <div class="form-row" style="display:block;">
+      <table class="qual-table">
+        <thead>
+          <tr>
+            <th>Sl.No.</th>
+            <th>Examination</th>
+            <th>Board / University</th>
+            <th>Percentage</th>
+            <th>Year of Passing</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Class X</td>
+            <td><input type="text" name="board_10" maxlength="20" placeholder="e.g. CBSE" /></td>
+            <td><input type="number" name="pct_10" min="0" max="100" step="0.01" placeholder="xx.xx" /></td>
+            <td><input type="text" name="yr_10" maxlength="4" placeholder="YYYY" /></td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Class XII</td>
+            <td><input type="text" name="board_12" maxlength="20" /></td>
+            <td><input type="number" name="pct_12" min="0" max="100" step="0.01" /></td>
+            <td><input type="text" name="yr_12" maxlength="4" /></td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Graduation</td>
+            <td><input type="text" name="board_ug" maxlength="20" /></td>
+            <td><input type="number" name="pct_ug" min="0" max="100" step="0.01" /></td>
+            <td><input type="text" name="yr_ug" maxlength="4" /></td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>Masters</td>
+            <td><input type="text" name="board_pg" maxlength="20" /></td>
+            <td><input type="number" name="pct_pg" min="0" max="100" step="0.01" /></td>
+            <td><input type="text" name="yr_pg" maxlength="4" /></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- ===== COURSE APPLIED FOR ===== -->
+    <div class="section-heading">Course Applied For</div>
+
+    <div class="form-row">
+      <label>Course</label>
+      <div class="radio-group">
+        <label><input type="radio" name="course" value="BCA" /> BCA</label>
+        <label><input type="radio" name="course" value="BCom" /> B.Com</label>
+        <label><input type="radio" name="course" value="BSc" /> B.Sc</label>
+        <label><input type="radio" name="course" value="BA" /> B.A</label>
+        <label><input type="radio" name="course" value="PGDAC" /> PGDAC</label>
+        <label><input type="radio" name="course" value="MCA" /> MCA</label>
+      </div>
+    </div>
+
+    <!-- ===== BUTTONS ===== -->
+    <div class="btn-row">
+      <button type="submit" class="btn-submit">Submit</button>
+      <button type="reset" class="btn-reset">Reset</button>
+    </div>
+
+  </form>
+</div>
+
+</body>
+</html>
